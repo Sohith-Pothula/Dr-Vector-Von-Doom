@@ -1,0 +1,6 @@
+{
+  "name": "Latveria AR — Doomsday Sovereign Mirror",
+  "description": "Real-time AR mirror that transforms your attire into Doctor Doom's armored cloak with a right-hand finger snap, paired with gesture-cast emerald sorcery and spatial orchestral audio.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
